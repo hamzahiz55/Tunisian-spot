@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "307381020373",
+    "project_id": "tunisian-spot",
+    "storage_bucket": "tunisian-spot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307381020373:android:2664445e7dcb0ca39a645c",
+        "android_client_info": {
+          "package_name": "com.example.tunisia_spots"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMcHPxXejxIrEu7Zl96eP0iPujK8BaP9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
